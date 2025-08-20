@@ -1,0 +1,38 @@
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: Tahoma;
+  color: lightgray;
+}
+
+.about-container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.about-intro {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.about-section {
+  margin-bottom: 30px;
+}
+
+.about-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: grey;
+}
+
+.about-section p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+
+

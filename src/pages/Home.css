@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: white;
+  color: grey;
+}
+
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+
+
+.inventory {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.inventory h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
